@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Discover natural-inspired handmade soaps at Organic Quality. Neem, aloe vera, rice, coffee and rose soaps.">
+<title>Organic Quality | Natural Handmade Soaps</title>
+
+<style>
+:root {
+  --green: #254d35;
+  --dark: #183725;
+  --cream: #faf8ef;
+  --gold: #d5ad6a;
+  --white: #fff;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {
+  font-family:Arial,sans-serif;
+  background:var(--cream);
+  color:var(--dark);
+}
+header {
+  background:var(--green);
+  color:white;
+  padding:18px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:15px;
+}
+.logo {font-size:24px;font-weight:bold}
+nav {display:flex;gap:18px;flex-wrap:wrap}
+nav a {color:white;text-decoration:none;font-size:14px}
+nav a:hover {color:var(--gold)}
+.hero {
+  min-height:480px;
+  padding:90px 8%;
+  display:flex;
+  align-items:center;
+  color:white;
+  background:
+  linear-gradient(90deg,rgba(16,43,27,.9),rgba(16,43,27,.25)),
+  url("https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?w=1600")
+  center/cover;
+}
+.hero-content {max-width:570px}
+.hero h1 {font-size:50px;margin-bottom:20px}
+.hero p {font-size:18px;line-height:1.7;margin-bottom:28px}
+.btn {
+  display:inline-block;
+  background:var(--gold);
+  color:#183725;
+  padding:14px 25px;
+  border:0;
+  border-radius:5px;
+  font-weight:bold;
+  text-decoration:none;
+  cursor:pointer;
+}
+section {padding:65px 7%;text-align:center}
+.heading {font-size:32px;margin-bottom:12px}
+.subtitle {color:#777;margin-bottom:35px;line-height:1.6}
+.features {
+  background:#eaf0e5;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:25px;
+}
+.feature h2 {font-size:30px;margin-bottom:12px}
+.feature p {color:#667568;line-height:1.5}
+.products {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+}
+.product {
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 4px 18px #00000012;
+  padding-bottom:22px;
+}
+.product img {
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+.product h3 {margin:16px 0 8px}
+.product p {color:#777;padding:0 15px;min-height:38px;font-size:14px;line-height:1.5}
+.price {display:block;color:var(--green);font-size:21px;font-weight:bold;margin:15px}
+.product button {
+  background:var(--green);
+  color:white;
+  border:0;
+  padding:12px 22px;
+  border-radius:5px;
+  cursor:pointer;
+}
+.product button:hover {background:var(--gold);color:var(--dark)}
+#cart {background:#edf1e8}
+.cart {
+  background:white;
+  max-width:600px;
+  margin:auto;
+  padding:25px;
+  border-radius:12px;
+  text-align:left;
+}
+.cart-item {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  padding:12px 0;
+  border-bottom:1px solid #eee;
+}
+.remove {
+  color:#a33;
+  background:#fff0f0;
+  border:0;
+  border-radius:4px;
+  padding:7px 10px;
+  cursor:pointer;
+}
+.total {font-size:21px;margin:22px 0}
+.empty {color:#888;padding:15px 0}
+.about {
+  max-width:750px;
+  margin:auto;
+  line-height:1.9;
+  color:#536356;
+}
+footer {
+  background:var(--green);
+  color:white;
+  padding:35px 15px;
+  text-align:center;
+  line-height:2;
+}
+footer a {color:var(--gold)}
+@media(max-width:600px) {
+  header {justify-content:center}
+  nav {justify-content:center}
+  .hero {min-height:400px;padding:65px 7%}
+  .hero h1 {font-size:37px}
+  .hero p {font-size:16px}
+  section {padding:48px 5%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🌿 Organic Quality</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#cart">Cart 🛒</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <div class="hero-content">
+    <h1>Nature's Goodness in Every Bar</h1>
+    <p>
+      Experience nature-inspired skincare with our
+      beautiful collection of handmade soaps.
+      Neem, aloe vera, rice, coffee, rose and more!
+    </p>
+    <a href="#products" class="btn">Shop Now</a>
+  </div>
+</div>
+
+<section class="features">
+  <div class="feature">
+    <h2>🌿</h2>
+    <h3>Nature Inspired</h3>
+    <p>Inspired by ingredients from nature.</p>
+  </div>
+  <div class="feature">
+    <h2>🧼</h2>
+    <h3>Handmade Care</h3>
+    <p>Thoughtfully crafted soap collection.</p>
+  </div>
+  <div class="feature">
+    <h2>✨</h2>
+    <h3>Everyday Luxury</h3>
+    <p>Make your bathing routine special.</p>
+  </div>
+  <div class="feature">
+    <h2>💚</h2>
+    <h3>Simple Beauty</h3>
+    <p>Celebrate the goodness of nature.</p>
+  </div>
+</section>
+
+<section id="products">
+  <h2 class="heading">Our Soap Collection</h2>
+  <p class="subtitle">Discover your favourite natural-inspired soap.</p>
+
+  <div class="products">
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1600428853876-fb5a850b444f?w=600" alt="Neem soap">
+      <h3>Neem Soap</h3>
+      <p>A neem-inspired cleansing bar.</p>
+      <span class="price">Rs. 350</span>
+      <button onclick="addToCart('Neem Soap',350)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?w=600" alt="Aloe vera soap">
+      <h3>Aloe Vera Soap</h3>
+      <p>A refreshing aloe vera-inspired bar.</p>
+      <span class="price">Rs. 350</span>
+      <button onclick="addToCart('Aloe Vera Soap',350)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600" alt="Rice soap">
+      <h3>Rice Soap</h3>
+      <p>A gentle rice-inspired cleansing bar.</p>
+      <span class="price">Rs. 400</span>
+      <button onclick="addToCart('Rice Soap',400)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1607006483225-5f4c2b0c0f5b?w=600" alt="Coffee soap">
+      <h3>Coffee Soap</h3>
+      <p>A coffee-inspired bathing experience.</p>
+      <span class="price">Rs. 400</span>
+      <button onclick="addToCart('Coffee Soap',400)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600" alt="Rose soap">
+      <h3>Rose Soap</h3>
+      <p>A lovely rose-inspired soap bar.</p>
+      <span class="price">Rs. 400</span>
+      <button onclick="addToCart('Rose Soap',400)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600" alt="Turmeric soap">
+      <h3>Turmeric Soap</h3>
+      <p>A turmeric-inspired cleansing bar.</p>
+      <span class="price">Rs. 350</span>
+      <button onclick="addToCart('Turmeric Soap',350)">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="cart">
+  <h2 class="heading">Your Shopping Cart 🛒</h2>
+  <p class="subtitle">Review your selected products.</p>
+  <div class="cart">
+    <div id="cart-items" class="empty">Your cart is empty.</div>
+    <h3 class="total">Total: Rs. <span id="total">0</span></h3>
+    <button class="btn" onclick="checkout()">Order on WhatsApp</button>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="heading">About Organic Quality</h2>
+  <div class="about">
+    <p>
+      Welcome to Organic Quality, where nature meets
+      everyday skincare. We bring you a collection of
+      soaps inspired by neem, aloe vera, rice, coffee,
+      rose, turmeric and other natural ingredients.
+    </p>
+    <br>
+    <p>
+      Our goal is to make everyday bathing a refreshing
+      and enjoyable experience. Discover our collection
+      and find the soap you love.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <h2>🌿 Organic Quality</h2>
+  <p>Nature's Goodness in Every Bar</p>
+  <p>For orders and enquiries, contact us on WhatsApp.</p>
+  <p>© 2026 Organic Quality. All Rights Reserved.</p>
+</footer>
+
+<script>
+let cart = [];
+
+function addToCart(name, price) {
+  cart.push({name, price});
+  updateCart();
+}
+
+function updateCart() {
+  const items = document.getElementById("cart-items");
+  let total = 0;
+
+  items.innerHTML = "";
+
+  cart.forEach((item, index) => {
+    total += item.price;
+
+    const row = document.createElement("div");
+    row.className = "cart-item";
+
+    const label = document.createElement("span");
+    label.textContent = item.name + " - Rs. " + item.price;
+
+    const remove = document.createElement("button");
+    remove.className = "remove";
+    remove.textContent = "Remove";
+    remove.onclick = () => removeItem(index);
+
+    row.append(label, remove);
+    items.appendChild(row);
+  });
+
+  if (cart.length === 0) {
+    items.className = "empty";
+    items.textContent = "Your cart is empty.";
+  } else {
+    items.className = "";
+  }
+
+  document.getElementById("total").textContent = total;
+}
+
+function removeItem(index) {
+  cart.splice(index, 1);
+  updateCart();
+}
+
+function checkout() {
+  if (!cart.length) {
+    alert("Please add a product first!");
+    return;
+  }
+
+  let message = "Hello Organic Quality! I want to order:\n";
+  let total = 0;
+
+  cart.forEach(item => {
+    message += "\n" + item.name + " - Rs. " + item.price;
+    total += item.price;
+  });
+
+  message += "\n\nTotal: Rs. " + total;
+
+  // Replace with your WhatsApp number.
+  const phone = "923001234567";
+
+  window.open(
+    "https://wa.me/" + phone + "?text=" +
+    encodeURIComponent(message),
+    "_blank"
+  );
+}
+</script>
+
+</body>
+</html>
